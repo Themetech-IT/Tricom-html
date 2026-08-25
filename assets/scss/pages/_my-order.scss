@@ -1,0 +1,10 @@
+.my-order {
+    .desc-title {
+        display: none;
+    }
+    .orders {
+        &.section-gap {
+            margin-bottom: 0px;
+        }
+    }
+}
